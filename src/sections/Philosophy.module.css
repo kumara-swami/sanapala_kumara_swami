@@ -1,0 +1,30 @@
+.philosophySection {
+  padding-top: 7rem;
+  padding-bottom: 7rem;
+}
+
+@media (min-width: 1024px) {
+  .philosophySection {
+    padding-top: 9rem;
+    padding-bottom: 9rem;
+  }
+}
+
+.philosophyGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 640px) {
+  .philosophyGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .philosophyGrid {
+    gap: 3rem;
+  }
+}

@@ -1,0 +1,32 @@
+/* ===== Subtle Background Gradient ===== */
+.mainWrapper {
+  position: relative;
+  z-index: 10;
+  background-color: var(--color-bg); /* Use base background color */
+}
+
+.footerRevealContainer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: -1;
+}
+
+.gradientBg {
+  background: linear-gradient(180deg, var(--color-bg) 0%, rgba(37, 99, 235, 0.03) 50%, var(--color-bg) 100%);
+}
+
+/* ===== Dark Section ===== */
+.dark-section {
+  background: var(--color-bg-dark);
+  color: #F9FAFB;
+}
+
+.dark-section :global(.section-title) {
+  color: #F9FAFB;
+}
+
+.dark-section :global(.section-description) {
+  color: #9CA3AF;
+}
